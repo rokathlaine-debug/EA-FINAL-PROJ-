@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submitted Documents - CRMS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>🏛️ Municipal e-Government System</h1>
+                <p class="tagline">Citizen Services Portal</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Dashboard</a></li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link active">Citizen Records (CRMS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="crms-birth-registration.html">Birth Registration</a></li>
+                    <li><a href="crms-certificate-validation.html">Certificate Validation</a></li>
+                    <li><a href="crms-submitted-documents.html">Submitted Documents</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Tax Collection (TCS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="tcs-tin-submission.html">TIN Submission</a></li>
+                    <li><a href="tcs-taxpayer-profile.html">Taxpayer Profile</a></li>
+                    <li><a href="tcs-clearance-status.html">Clearance Status</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Permits & Licensing (PLS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="pls-business-permit.html">Business Permit Application</a></li>
+                    <li><a href="pls-requirements.html">Document Requirements</a></li>
+                    <li><a href="pls-permit-status.html">Permit Status</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="form-section">
+            <div class="breadcrumb">
+                <a href="index.html">Dashboard</a> &gt; 
+                <a href="#">CRMS</a> &gt; 
+                <span>Submitted Documents</span>
+            </div>
+
+            <h2>Submitted Documents and Records</h2>
+            <p class="section-subtitle">View all submitted documents for citizen records</p>
+
+            <!-- Filter Section -->
+            <div class="form-container">
+                <h3>Filter Documents</h3>
+                <form class="search-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="filter-status">Status</label>
+                            <select id="filter-status" name="filter-status">
+                                <option value="">All Statuses</option>
+                                <option value="approved">Approved</option>
+                                <option value="pending">Pending</option>
+                                <option value="rejected">Rejected</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="filter-year">Year</label>
+                            <select id="filter-year" name="filter-year">
+                                <option value="">All Years</option>
+                                <option value="2025">2025</option>
+                                <option value="2024">2024</option>
+                                <option value="2023">2023</option>
+                            </select>
+                        </div>
+                        <div class="form-group" style="display: flex; align-items: flex-end;">
+                            <button type="submit" class="btn btn-primary">Apply Filter</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Documents Table -->
+            <section class="recent-activity">
+                <h3>All Submitted Documents</h3>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Reference No.</th>
+                                <th>Document Type</th>
+                                <th>Submission Date</th>
+                                <th>Submitted By</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>CRMS-2025-00145</td>
+                                <td>Birth Certificate</td>
+                                <td>November 18, 2025</td>
+                                <td>Maria Santos Garcia</td>
+                                <td><span class="status-badge approved">Approved</span></td>
+                                <td><button class="btn btn-secondary">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>CRMS-2025-00298</td>
+                                <td>Birth Certificate</td>
+                                <td>November 20, 2025</td>
+                                <td>Juan Dela Cruz Reyes</td>
+                                <td><span class="status-badge pending">Pending Verification</span></td>
+                                <td><button class="btn btn-secondary">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>CRMS-2025-00156</td>
+                                <td>Birth Certificate</td>
+                                <td>November 19, 2025</td>
+                                <td>Ana Villanueva Mercado</td>
+                                <td><span class="status-badge rejected">Requires Information</span></td>
+                                <td><button class="btn btn-secondary">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>CRMS-2024-05423</td>
+                                <td>Birth Certificate</td>
+                                <td>September 12, 2024</td>
+                                <td>Pedro Reyes Santos</td>
+                                <td><span class="status-badge approved">Approved</span></td>
+                                <td><button class="btn btn-secondary">View</button></td>
+                            </tr>
+                            <tr>
+                                <td>CRMS-2024-04891</td>
+                                <td>Birth Certificate</td>
+                                <td>August 25, 2024</td>
+                                <td>Rosa Lopez Cruz</td>
+                                <td><span class="status-badge approved">Approved</span></td>
+                                <td><button class="btn btn-secondary">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Additional Information -->
+            <div class="info-box">
+                <h4>📌 Submitted Documents Information</h4>
+                <ul>
+                    <li>All submitted documents are stored securely in our system</li>
+                    <li>You can access your documents at any time using your reference number</li>
+                    <li>Approved certificates can be downloaded and printed</li>
+                    <li>Rejected submissions provide reasons and allow resubmission</li>
+                    <li>Documents are retained for legal compliance and historical records</li>
+                    <li>For document-related inquiries, contact the Records Management Office</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Municipal e-Government System. All rights reserved.</p>
+            <p>For assistance, contact the Municipal Administration Office</p>
+        </div>
+    </footer>
+</body>
+</html>

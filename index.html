@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Municipal e-Government System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>🏛️ Municipal e-Government System</h1>
+                <p class="tagline">Citizen Services Portal</p>
+            </div>
+            <div class="header-info">
+                <span class="date-time" id="datetime"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link active">Dashboard</a></li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Citizen Records (CRMS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="crms-birth-registration.html">Birth Registration</a></li>
+                    <li><a href="crms-certificate-validation.html">Certificate Validation</a></li>
+                    <li><a href="crms-submitted-documents.html">Submitted Documents</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Tax Collection (TCS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="tcs-tin-submission.html">TIN Submission</a></li>
+                    <li><a href="tcs-taxpayer-profile.html">Taxpayer Profile</a></li>
+                    <li><a href="tcs-clearance-status.html">Clearance Status</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Permits & Licensing (PLS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="pls-business-permit.html">Business Permit Application</a></li>
+                    <li><a href="pls-requirements.html">Document Requirements</a></li>
+                    <li><a href="pls-permit-status.html">Permit Status</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="dashboard">
+            <h2>Dashboard</h2>
+            <p class="section-subtitle">System Overview and Quick Statistics</p>
+
+            <!-- Overview Cards -->
+            <div class="overview-container">
+                <div class="overview-card citizens">
+                    <div class="card-icon">👥</div>
+                    <div class="card-content">
+                        <h3>Total Citizens</h3>
+                        <p class="card-value">45,230</p>
+                        <span class="card-stat">Registered profiles</span>
+                    </div>
+                </div>
+
+                <div class="overview-card businesses">
+                    <div class="card-icon">🏢</div>
+                    <div class="card-content">
+                        <h3>Total Businesses</h3>
+                        <p class="card-value">8,542</p>
+                        <span class="card-stat">Active businesses</span>
+                    </div>
+                </div>
+
+                <div class="overview-card permits">
+                    <div class="card-icon">📋</div>
+                    <div class="card-content">
+                        <h3>Pending Permits</h3>
+                        <p class="card-value">342</p>
+                        <span class="card-stat">Awaiting approval</span>
+                    </div>
+                </div>
+
+                <div class="overview-card taxes">
+                    <div class="card-icon">💰</div>
+                    <div class="card-content">
+                        <h3>Pending Tax Clearances</h3>
+                        <p class="card-value">156</p>
+                        <span class="card-stat">Pending verification</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recent Activity Section -->
+            <section class="recent-activity">
+                <h3>Recent System Activity</h3>
+                <div class="activity-table-wrapper">
+                    <table class="activity-table">
+                        <thead>
+                            <tr>
+                                <th>Service</th>
+                                <th>Action</th>
+                                <th>Date & Time</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Birth Registration (CRMS)</td>
+                                <td>New submission received</td>
+                                <td>Nov 21, 2025 - 10:45 AM</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>Tax Verification (TCS)</td>
+                                <td>Clearance verified</td>
+                                <td>Nov 21, 2025 - 09:30 AM</td>
+                                <td><span class="status-badge approved">Approved</span></td>
+                            </tr>
+                            <tr>
+                                <td>Business Permit (PLS)</td>
+                                <td>Application review</td>
+                                <td>Nov 20, 2025 - 02:15 PM</td>
+                                <td><span class="status-badge processing">Processing</span></td>
+                            </tr>
+                            <tr>
+                                <td>Certificate Issuance (CRMS)</td>
+                                <td>PSA verification completed</td>
+                                <td>Nov 20, 2025 - 11:00 AM</td>
+                                <td><span class="status-badge approved">Approved</span></td>
+                            </tr>
+                            <tr>
+                                <td>Tax Clearance (TCS)</td>
+                                <td>Documents requested</td>
+                                <td>Nov 19, 2025 - 03:45 PM</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Quick Links Section -->
+            <section class="quick-links">
+                <h3>Quick Access Services</h3>
+                <div class="quick-links-container">
+                    <a href="crms-birth-registration.html" class="quick-link-card">
+                        <span class="link-icon">📝</span>
+                        <span class="link-label">Submit Birth Certificate</span>
+                    </a>
+                    <a href="tcs-tin-submission.html" class="quick-link-card">
+                        <span class="link-icon">🏷️</span>
+                        <span class="link-label">Apply for TIN</span>
+                    </a>
+                    <a href="pls-business-permit.html" class="quick-link-card">
+                        <span class="link-icon">🎫</span>
+                        <span class="link-label">Business Permit</span>
+                    </a>
+                    <a href="tcs-clearance-status.html" class="quick-link-card">
+                        <span class="link-icon">✅</span>
+                        <span class="link-label">Tax Clearance</span>
+                    </a>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Municipal e-Government System. All rights reserved.</p>
+            <p>For assistance, contact the Municipal Administration Office</p>
+        </div>
+    </footer>
+
+    <script>
+        // Update date and time
+        function updateDateTime() {
+            const now = new Date();
+            const options = { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit'
+            };
+            document.getElementById('datetime').textContent = now.toLocaleDateString('en-US', options);
+        }
+        updateDateTime();
+        setInterval(updateDateTime, 1000);
+    </script>
+</body>
+</html>

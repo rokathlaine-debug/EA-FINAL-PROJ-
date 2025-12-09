@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taxpayer Profile - TCS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>🏛️ Municipal e-Government System</h1>
+                <p class="tagline">Citizen Services Portal</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Dashboard</a></li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Citizen Records (CRMS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="crms-birth-registration.html">Birth Registration</a></li>
+                    <li><a href="crms-certificate-validation.html">Certificate Validation</a></li>
+                    <li><a href="crms-submitted-documents.html">Submitted Documents</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link active">Tax Collection (TCS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="tcs-tin-submission.html">TIN Submission</a></li>
+                    <li><a href="tcs-taxpayer-profile.html">Taxpayer Profile</a></li>
+                    <li><a href="tcs-clearance-status.html">Clearance Status</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Permits & Licensing (PLS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="pls-business-permit.html">Business Permit Application</a></li>
+                    <li><a href="pls-requirements.html">Document Requirements</a></li>
+                    <li><a href="pls-permit-status.html">Permit Status</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="form-section">
+            <div class="breadcrumb">
+                <a href="index.html">Dashboard</a> &gt; 
+                <a href="#">TCS</a> &gt; 
+                <span>Taxpayer Profile</span>
+            </div>
+
+            <h2>Taxpayer Profile and Account Information</h2>
+            <p class="section-subtitle">View and manage your taxpayer account information</p>
+
+            <!-- Profile Information -->
+            <div class="profile-card">
+                <h3>Personal Information</h3>
+                <div class="profile-info">
+                    <div class="profile-row">
+                        <span class="profile-label">TIN:</span>
+                        <span class="profile-value">098-765-432-101</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Name:</span>
+                        <span class="profile-value">Cruz Manufacturing Corporation</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Business Type:</span>
+                        <span class="profile-value">Manufacturing</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Registration Date:</span>
+                        <span class="profile-value">June 15, 2018</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Status:</span>
+                        <span class="status-badge approved">Active</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Business Address:</span>
+                        <span class="profile-value">123 Industrial Avenue, Barangay San Juan, City, Province</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Contact Number:</span>
+                        <span class="profile-value">(02) 8123-4567</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Email Address:</span>
+                        <span class="profile-value">contact@cruzmanufacturing.com</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tax Account Summary -->
+            <section class="tax-section">
+                <h3>Tax Account Summary</h3>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Tax Year</th>
+                                <th>Tax Filed</th>
+                                <th>Total Tax Paid</th>
+                                <th>Balance Due</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>2025</td>
+                                <td>✓ Yes</td>
+                                <td>₱90,000.00</td>
+                                <td>₱101,475.00</td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                            </tr>
+                            <tr>
+                                <td>2024</td>
+                                <td>✓ Yes</td>
+                                <td>₱165,000.00</td>
+                                <td>₱0.00</td>
+                                <td><span class="status-badge approved">Fully Paid</span></td>
+                            </tr>
+                            <tr>
+                                <td>2023</td>
+                                <td>✓ Yes</td>
+                                <td>₱155,000.00</td>
+                                <td>₱0.00</td>
+                                <td><span class="status-badge approved">Fully Paid</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="summary-box">
+                    <p><strong>Total Outstanding Balance:</strong> <span class="amount">₱101,475.00</span></p>
+                </div>
+            </section>
+
+            <!-- Payment History -->
+            <section class="tax-section">
+                <h3>Payment History</h3>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Payment Date</th>
+                                <th>Amount Paid</th>
+                                <th>Tax Year</th>
+                                <th>Payment Reference</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>November 15, 2025</td>
+                                <td>₱45,000.00</td>
+                                <td>2025</td>
+                                <td>PAY-2025-08842</td>
+                                <td><span class="status-badge approved">Confirmed</span></td>
+                            </tr>
+                            <tr>
+                                <td>October 28, 2025</td>
+                                <td>₱45,000.00</td>
+                                <td>2025</td>
+                                <td>PAY-2025-07651</td>
+                                <td><span class="status-badge approved">Confirmed</span></td>
+                            </tr>
+                            <tr>
+                                <td>December 10, 2024</td>
+                                <td>₱82,500.00</td>
+                                <td>2024</td>
+                                <td>PAY-2024-15234</td>
+                                <td><span class="status-badge approved">Confirmed</span></td>
+                            </tr>
+                            <tr>
+                                <td>November 20, 2024</td>
+                                <td>₱82,500.00</td>
+                                <td>2024</td>
+                                <td>PAY-2024-14521</td>
+                                <td><span class="status-badge approved">Confirmed</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Filing Status -->
+            <section class="clearance-section">
+                <h3>Filing Status and Compliance</h3>
+                <div class="profile-info">
+                    <div class="profile-row">
+                        <span class="profile-label">Last Income Tax Return Filed:</span>
+                        <span class="profile-value">April 15, 2025 (Tax Year 2024)</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Business Tax Filed:</span>
+                        <span class="profile-value">January 30, 2025 (Current Year 2025)</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Withholding Tax Filed:</span>
+                        <span class="profile-value">✓ Current</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Compliance Rating:</span>
+                        <span class="profile-value" style="color: var(--success-color); font-weight: bold;">Good Standing</span>
+                    </div>
+                    <div class="profile-row">
+                        <span class="profile-label">Penalties/Violations:</span>
+                        <span class="profile-value">None on record</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Actions -->
+            <section class="payment-section">
+                <h3>Quick Actions</h3>
+                <div class="payment-methods">
+                    <div class="payment-card">
+                        <h4>📊 View Detailed Reports</h4>
+                        <p>Access comprehensive tax reports and statements</p>
+                        <button class="btn btn-secondary">Generate Report</button>
+                    </div>
+                    <div class="payment-card">
+                        <h4>💳 Make Payment</h4>
+                        <p>Pay outstanding tax obligations online</p>
+                        <button class="btn btn-primary">Pay Now</button>
+                    </div>
+                    <div class="payment-card">
+                        <h4>📝 File Return</h4>
+                        <p>File tax returns for current or past years</p>
+                        <button class="btn btn-secondary">File Return</button>
+                    </div>
+                    <div class="payment-card">
+                        <h4>📋 Request Clearance</h4>
+                        <p>Request Tax Clearance Certificate</p>
+                        <button class="btn btn-secondary">Request</button>
+                    </div>
+                    <div class="payment-card">
+                        <h4>⚙️ Update Profile</h4>
+                        <p>Update account information and details</p>
+                        <button class="btn btn-secondary">Edit Profile</button>
+                    </div>
+                    <div class="payment-card">
+                        <h4>📞 Get Support</h4>
+                        <p>Contact the Tax Administration Office</p>
+                        <button class="btn btn-secondary">Contact Us</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Information Box -->
+            <div class="info-box">
+                <h4>📌 Taxpayer Account Information</h4>
+                <ul>
+                    <li>Keep your TIN confidential and use it for all tax-related transactions</li>
+                    <li>Update your profile information immediately if there are any changes</li>
+                    <li>Maintain compliance with all tax filing and payment requirements</li>
+                    <li>Download and retain copies of all tax documents and receipts</li>
+                    <li>Pay attention to filing deadlines to avoid penalties</li>
+                    <li>Contact the Tax Administration Office for any concerns or clarifications</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Municipal e-Government System. All rights reserved.</p>
+            <p>For assistance, contact the Municipal Administration Office</p>
+        </div>
+    </footer>
+</body>
+</html>

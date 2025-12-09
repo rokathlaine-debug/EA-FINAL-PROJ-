@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TIN Submission - TCS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>🏛️ Municipal e-Government System</h1>
+                <p class="tagline">Citizen Services Portal</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Dashboard</a></li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Citizen Records (CRMS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="crms-birth-registration.html">Birth Registration</a></li>
+                    <li><a href="crms-certificate-validation.html">Certificate Validation</a></li>
+                    <li><a href="crms-submitted-documents.html">Submitted Documents</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link active">Tax Collection (TCS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="tcs-tin-submission.html">TIN Submission</a></li>
+                    <li><a href="tcs-taxpayer-profile.html">Taxpayer Profile</a></li>
+                    <li><a href="tcs-clearance-status.html">Clearance Status</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Permits & Licensing (PLS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="pls-business-permit.html">Business Permit Application</a></li>
+                    <li><a href="pls-requirements.html">Document Requirements</a></li>
+                    <li><a href="pls-permit-status.html">Permit Status</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="form-section">
+            <div class="breadcrumb">
+                <a href="index.html">Dashboard</a> &gt; 
+                <a href="#">TCS</a> &gt; 
+                <span>TIN Submission</span>
+            </div>
+
+            <h2>Taxpayer Identification Number (TIN) Application</h2>
+            <p class="section-subtitle">Apply for TIN or verify existing taxpayer registration</p>
+
+            <!-- Form Container -->
+            <div class="form-container">
+                <form class="tin-form">
+                    <!-- Section: Personal Information -->
+                    <fieldset class="form-fieldset">
+                        <legend>Personal Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="applicant-type">Applicant Type *</label>
+                                <select id="applicant-type" name="applicant-type" required>
+                                    <option value="">Select Type</option>
+                                    <option value="individual">Individual</option>
+                                    <option value="business">Business Entity</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstname">First Name *</label>
+                                <input type="text" id="firstname" name="firstname" required placeholder="First name">
+                            </div>
+                            <div class="form-group">
+                                <label for="middlename">Middle Name</label>
+                                <input type="text" id="middlename" name="middlename" placeholder="Middle name">
+                            </div>
+                            <div class="form-group">
+                                <label for="lastname">Last Name *</label>
+                                <input type="text" id="lastname" name="lastname" required placeholder="Last name">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dob">Date of Birth *</label>
+                                <input type="date" id="dob" name="dob" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="civil-status">Civil Status</label>
+                                <select id="civil-status" name="civil-status">
+                                    <option value="">Select Status</option>
+                                    <option value="single">Single</option>
+                                    <option value="married">Married</option>
+                                    <option value="widowed">Widowed</option>
+                                </select>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Identification -->
+                    <fieldset class="form-fieldset">
+                        <legend>Identification Details</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id-type">Valid ID Type *</label>
+                                <select id="id-type" name="id-type" required>
+                                    <option value="">Select ID Type</option>
+                                    <option value="passport">Passport</option>
+                                    <option value="drivers">Driver's License</option>
+                                    <option value="national">National ID</option>
+                                    <option value="sss">SSS ID</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="id-number">ID Number *</label>
+                                <input type="text" id="id-number" name="id-number" required placeholder="ID number">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="id-expiry">ID Expiry Date *</label>
+                                <input type="date" id="id-expiry" name="id-expiry" required>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Contact Information -->
+                    <fieldset class="form-fieldset">
+                        <legend>Contact Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required placeholder="email@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Mobile Number *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="09XX-XXX-XXXX">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="address">Complete Address *</label>
+                                <textarea id="address" name="address" required placeholder="House/Building No., Street, Barangay, City/Municipality, Province" rows="3"></textarea>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Document Upload -->
+                    <fieldset class="form-fieldset">
+                        <legend>Supporting Documents</legend>
+                        
+                        <div class="form-group">
+                            <label for="id-scan">Valid ID Scan (PDF, JPG, PNG) *</label>
+                            <input type="file" id="id-scan" name="id-scan" accept=".pdf,.jpg,.png" required>
+                            <small>Maximum file size: 5MB</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="proof-address">Proof of Address (Utility Bill, ID, etc.) *</label>
+                            <input type="file" id="proof-address" name="proof-address" accept=".pdf,.jpg,.png" required>
+                            <small>Not older than 6 months</small>
+                        </div>
+                    </fieldset>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit TIN Application</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Information Box -->
+            <div class="info-box">
+                <h4>📌 TIN Application Information</h4>
+                <p><strong>What is TIN?</strong> A Taxpayer Identification Number (TIN) is a unique nine-digit number assigned to all individuals and businesses engaged in any business, trade, or occupation in the Philippines.</p>
+                <ul>
+                    <li>TIN is required for tax filing purposes</li>
+                    <li>Processing time: 3-5 business days</li>
+                    <li>You will receive confirmation via email</li>
+                    <li>Keep your reference number for follow-up</li>
+                    <li>No application fees required</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Municipal e-Government System. All rights reserved.</p>
+            <p>For assistance, contact the Municipal Administration Office</p>
+        </div>
+    </footer>
+</body>
+</html>

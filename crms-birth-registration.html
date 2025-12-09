@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birth Registration - CRMS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>🏛️ Municipal e-Government System</h1>
+                <p class="tagline">Citizen Services Portal</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Dashboard</a></li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link active">Citizen Records (CRMS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="crms-birth-registration.html">Birth Registration</a></li>
+                    <li><a href="crms-certificate-validation.html">Certificate Validation</a></li>
+                    <li><a href="crms-submitted-documents.html">Submitted Documents</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Tax Collection (TCS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="tcs-tin-submission.html">TIN Submission</a></li>
+                    <li><a href="tcs-taxpayer-profile.html">Taxpayer Profile</a></li>
+                    <li><a href="tcs-clearance-status.html">Clearance Status</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Permits & Licensing (PLS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="pls-business-permit.html">Business Permit Application</a></li>
+                    <li><a href="pls-requirements.html">Document Requirements</a></li>
+                    <li><a href="pls-permit-status.html">Permit Status</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="form-section">
+            <div class="breadcrumb">
+                <a href="index.html">Dashboard</a> &gt; 
+                <a href="#">CRMS</a> &gt; 
+                <span>Birth Registration</span>
+            </div>
+
+            <h2>Birth Registration and Certificate Issuance</h2>
+            <p class="section-subtitle">Submit birth registration information for PSA verification and certificate issuance</p>
+
+            <!-- Form Container -->
+            <div class="form-container">
+                <form class="registration-form">
+                    <!-- Section: Child Information -->
+                    <fieldset class="form-fieldset">
+                        <legend>Child Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="child-firstname">First Name *</label>
+                                <input type="text" id="child-firstname" name="child-firstname" required placeholder="First name">
+                            </div>
+                            <div class="form-group">
+                                <label for="child-middlename">Middle Name</label>
+                                <input type="text" id="child-middlename" name="child-middlename" placeholder="Middle name">
+                            </div>
+                            <div class="form-group">
+                                <label for="child-lastname">Last Name *</label>
+                                <input type="text" id="child-lastname" name="child-lastname" required placeholder="Last name">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="date-of-birth">Date of Birth *</label>
+                                <input type="date" id="date-of-birth" name="date-of-birth" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gender">Gender *</label>
+                                <select id="gender" name="gender" required>
+                                    <option value="">Select Gender</option>
+                                    <option value="male">Male</option>
+                                    <option value="female">Female</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Parent Information -->
+                    <fieldset class="form-fieldset">
+                        <legend>Parent/Guardian Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="mother-name">Mother's Full Name *</label>
+                                <input type="text" id="mother-name" name="mother-name" required placeholder="Full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="mother-maiden">Mother's Maiden Name</label>
+                                <input type="text" id="mother-maiden" name="mother-maiden" placeholder="Maiden name">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="father-name">Father's Full Name *</label>
+                                <input type="text" id="father-name" name="father-name" required placeholder="Full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="father-occupation">Father's Occupation</label>
+                                <input type="text" id="father-occupation" name="father-occupation" placeholder="Occupation">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Birth Details -->
+                    <fieldset class="form-fieldset">
+                        <legend>Birth Details</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="birthplace">Place of Birth *</label>
+                                <input type="text" id="birthplace" name="birthplace" required placeholder="City/Municipality, Province">
+                            </div>
+                            <div class="form-group">
+                                <label for="hospital-name">Hospital/Clinic Name</label>
+                                <input type="text" id="hospital-name" name="hospital-name" placeholder="Hospital or clinic name">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="attendant">Attending Physician/Midwife *</label>
+                                <input type="text" id="attendant" name="attendant" required placeholder="Name of attendant">
+                            </div>
+                            <div class="form-group">
+                                <label for="weight">Birth Weight (kg)</label>
+                                <input type="number" id="weight" name="weight" step="0.1" placeholder="Weight">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Document Upload -->
+                    <fieldset class="form-fieldset">
+                        <legend>Required Documents</legend>
+                        
+                        <div class="form-group">
+                            <label for="birth-cert-scan">Birth Certificate Scan (PDF, JPG, PNG) *</label>
+                            <input type="file" id="birth-cert-scan" name="birth-cert-scan" accept=".pdf,.jpg,.png" required>
+                            <small>Maximum file size: 5MB</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="id-proof">Valid ID Proof (PDF, JPG, PNG) *</label>
+                            <input type="file" id="id-proof" name="id-proof" accept=".pdf,.jpg,.png" required>
+                            <small>Passport, Driver's License, or National ID</small>
+                        </div>
+                    </fieldset>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit Registration</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Information Box -->
+            <div class="info-box">
+                <h4>📌 Important Information</h4>
+                <ul>
+                    <li>All fields marked with (*) are mandatory.</li>
+                    <li>Your registration will be verified with PSA (Philippine Statistics Authority).</li>
+                    <li>Processing time: 5-7 business days.</li>
+                    <li>You will receive a reference number via email upon submission.</li>
+                    <li>Keep your reference number for future inquiries.</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Municipal e-Government System. All rights reserved.</p>
+            <p>For assistance, contact the Municipal Administration Office</p>
+        </div>
+    </footer>
+</body>
+</html>

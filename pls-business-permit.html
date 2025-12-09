@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Permit Application - PLS</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <h1>🏛️ Municipal e-Government System</h1>
+                <p class="tagline">Citizen Services Portal</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Dashboard</a></li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Citizen Records (CRMS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="crms-birth-registration.html">Birth Registration</a></li>
+                    <li><a href="crms-certificate-validation.html">Certificate Validation</a></li>
+                    <li><a href="crms-submitted-documents.html">Submitted Documents</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link">Tax Collection (TCS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="tcs-tin-submission.html">TIN Submission</a></li>
+                    <li><a href="tcs-taxpayer-profile.html">Taxpayer Profile</a></li>
+                    <li><a href="tcs-clearance-status.html">Clearance Status</a></li>
+                </ul>
+            </li>
+            <li class="nav-dropdown">
+                <a href="#" class="nav-link active">Permits & Licensing (PLS)</a>
+                <ul class="dropdown-menu">
+                    <li><a href="pls-business-permit.html">Business Permit Application</a></li>
+                    <li><a href="pls-requirements.html">Document Requirements</a></li>
+                    <li><a href="pls-permit-status.html">Permit Status</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <section class="form-section">
+            <div class="breadcrumb">
+                <a href="index.html">Dashboard</a> &gt; 
+                <a href="#">PLS</a> &gt; 
+                <span>Business Permit Application</span>
+            </div>
+
+            <h2>Business Permit and Licensing Application</h2>
+            <p class="section-subtitle">Apply for a new business permit or renew existing permit and licensing</p>
+
+            <!-- Document Requirements Checklist -->
+            <div class="requirements-card">
+                <h3>📋 Document Requirements Checklist</h3>
+                <div class="checklist">
+                    <div class="checklist-item">
+                        <input type="checkbox" id="dti" disabled checked>
+                        <label for="dti"><strong>DTI Registration</strong> - Department of Trade and Industry certificate</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="crms" disabled checked>
+                        <label for="crms"><strong>CRMS Clearance</strong> - Citizen Record Management clearance</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="philhealth" disabled>
+                        <label for="philhealth"><strong>PhilHealth Coverage</strong> - Valid PhilHealth registration</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="sss" disabled>
+                        <label for="sss"><strong>SSS Registration</strong> - Social Security System registration</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="tax-clearance" disabled>
+                        <label for="tax-clearance"><strong>Tax Clearance</strong> - Proof of tax compliance</label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Container -->
+            <div class="form-container">
+                <h3>Business Permit Application Form</h3>
+                <form class="permit-form">
+                    <!-- Section: Business Information -->
+                    <fieldset class="form-fieldset">
+                        <legend>Business Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="business-name">Business Name *</label>
+                                <input type="text" id="business-name" name="business-name" required placeholder="Complete business name">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="business-type">Type of Business *</label>
+                                <select id="business-type" name="business-type" required>
+                                    <option value="">Select business type</option>
+                                    <option value="retail">Retail Trade</option>
+                                    <option value="wholesale">Wholesale Trade</option>
+                                    <option value="manufacturing">Manufacturing</option>
+                                    <option value="services">Services</option>
+                                    <option value="restaurant">Restaurant/Food Service</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="dti-registration">DTI Registration Number *</label>
+                                <input type="text" id="dti-registration" name="dti-registration" required placeholder="DTI number">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="business-address">Business Address *</label>
+                                <textarea id="business-address" name="business-address" required placeholder="House/Building No., Street, Barangay, City/Municipality" rows="2"></textarea>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Owner/Proprietor Information -->
+                    <fieldset class="form-fieldset">
+                        <legend>Owner/Proprietor Information</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="owner-name">Owner's Full Name *</label>
+                                <input type="text" id="owner-name" name="owner-name" required placeholder="Full name">
+                            </div>
+                            <div class="form-group">
+                                <label for="owner-email">Email *</label>
+                                <input type="email" id="owner-email" name="owner-email" required placeholder="email@example.com">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="owner-phone">Mobile Number *</label>
+                                <input type="tel" id="owner-phone" name="owner-phone" required placeholder="09XX-XXX-XXXX">
+                            </div>
+                            <div class="form-group">
+                                <label for="owner-tin">TIN *</label>
+                                <input type="text" id="owner-tin" name="owner-tin" required placeholder="Taxpayer Identification Number">
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Business Details -->
+                    <fieldset class="form-fieldset">
+                        <legend>Business Details</legend>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="number-employees">Number of Employees *</label>
+                                <input type="number" id="number-employees" name="number-employees" required min="0" placeholder="0">
+                            </div>
+                            <div class="form-group">
+                                <label for="business-capital">Estimated Business Capital *</label>
+                                <input type="number" id="business-capital" name="business-capital" required min="0" placeholder="PHP amount">
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="permit-type">Permit Type *</label>
+                                <select id="permit-type" name="permit-type" required>
+                                    <option value="">Select permit type</option>
+                                    <option value="new">New Business Permit</option>
+                                    <option value="renewal">Renewal</option>
+                                    <option value="transfer">Transfer of Location</option>
+                                </select>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Section: Document Upload -->
+                    <fieldset class="form-fieldset">
+                        <legend>Supporting Documents</legend>
+                        
+                        <div class="form-group">
+                            <label for="dti-cert">DTI Certificate (PDF, JPG, PNG) *</label>
+                            <input type="file" id="dti-cert" name="dti-cert" accept=".pdf,.jpg,.png" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="owner-id">Owner's Valid ID (PDF, JPG, PNG) *</label>
+                            <input type="file" id="owner-id" name="owner-id" accept=".pdf,.jpg,.png" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="tax-clearance-cert">Tax Clearance Certificate (PDF, JPG, PNG) *</label>
+                            <input type="file" id="tax-clearance-cert" name="tax-clearance-cert" accept=".pdf,.jpg,.png" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="proof-address">Proof of Address (PDF, JPG, PNG) *</label>
+                            <input type="file" id="proof-address" name="proof-address" accept=".pdf,.jpg,.png" required>
+                        </div>
+                    </fieldset>
+
+                    <!-- Agreement Section -->
+                    <fieldset class="form-fieldset">
+                        <legend>Agreement</legend>
+                        
+                        <div class="form-group">
+                            <div class="checkbox-group">
+                                <input type="checkbox" id="agree-terms" name="agree-terms" required>
+                                <label for="agree-terms">
+                                    I certify that the information provided is true and correct. I understand that false statements may result in denial of the permit and legal action.
+                                </label>
+                            </div>
+                        </div>
+                    </fieldset>
+
+                    <!-- Form Actions -->
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit Application</button>
+                        <button type="reset" class="btn btn-secondary">Clear Form</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Information Box -->
+            <div class="info-box">
+                <h4>📌 Business Permit Application Information</h4>
+                <ul>
+                    <li>Processing time: 3-5 business days (subject to document completeness)</li>
+                    <li>Permit validity: 1 year from issuance date</li>
+                    <li>Annual renewal is required for permit continuation</li>
+                    <li>Keep all original documents for inspection during business operations</li>
+                    <li>Non-compliance with regulations may result in permit suspension or revocation</li>
+                    <li>Contact the Business Licensing Office for inquiries</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Municipal e-Government System. All rights reserved.</p>
+            <p>For assistance, contact the Municipal Administration Office</p>
+        </div>
+    </footer>
+</body>
+</html>
